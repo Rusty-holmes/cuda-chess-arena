@@ -9,13 +9,13 @@ __global__ void score_moves(const Move* moves, float* scores, int count) {
   int i = blockIdx.x * blockDim.x + threadIdx.x;
   if (i >= count) return;
   Move m = moves[i];
-  int fx=m.from_sq%8, fy=m.from_sq/8, tx=m.to_sq%8, ty=m.to_sq/8;
+  int tx=m.to_sq%8, ty=m.to_sq/8;
   float center = 3.5f - (abs(tx-3)+abs(ty-3))*0.5f;
   float advance = (m.from_sq / 8 == 1 || m.from_sq / 8 == 6) ? 0.15f : 0.0f;
   scores[i] = m.captured_value * 1.0f + m.promotion_value * 0.8f +
               (m.gives_check ? 0.65f : 0.0f) + center * 0.12f + advance;
 }
-extern "C" int evaluate_moves(const int* packed, float* output, int count, int device) {
+extern "C" __declspec(dllexport) int evaluate_moves(const int* packed, float* output, int count, int device) {
   if (count <= 0) return 0;
   if (cudaSetDevice(device) != cudaSuccess) return 1;
   Move *dm=nullptr; float *ds=nullptr;
