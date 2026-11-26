@@ -1,0 +1,196 @@
+
+Ply 0  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b q k b n r |
+7 | p p p p p p p p |
+6 | . . . . . . . . |
+5 | . . . . . . . . |
+4 | . . . . . . . . |
+3 | . . . . . . . . |
+2 | P P P P P P P P |
+1 | R N B Q K B N R |
+  +-----------------+
+    a b c d e f g h
+
+White plays d4 (d2d4) | CPU | legal choices: 20 | device 0
+
+Ply 1  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b q k b n r |
+7 | p p p p p p p p |
+6 | . . . . . . . . |
+5 | . . . . . . . . |
+4 | . . . P . . . . |
+3 | . . . . . . . . |
+2 | P P P . P P P P |
+1 | R N B Q K B N R |
+  +-----------------+
+    a b c d e f g h
+
+Black plays d5 (d7d5) | CPU | legal choices: 20 | device 0
+
+Ply 2  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b q k b n r |
+7 | p p p . p p p p |
+6 | . . . . . . . . |
+5 | . . . p . . . . |
+4 | . . . P . . . . |
+3 | . . . . . . . . |
+2 | P P P . P P P P |
+1 | R N B Q K B N R |
+  +-----------------+
+    a b c d e f g h
+
+White plays Qd3 (d1d3) | CPU | legal choices: 27 | device 0
+
+Ply 3  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b q k b n r |
+7 | p p p . p p p p |
+6 | . . . . . . . . |
+5 | . . . p . . . . |
+4 | . . . P . . . . |
+3 | . . . Q . . . . |
+2 | P P P . P P P P |
+1 | R N B . K B N R |
+  +-----------------+
+    a b c d e f g h
+
+Black plays Qd6 (d8d6) | CPU | legal choices: 27 | device 0
+
+Ply 4  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b . k b n r |
+7 | p p p . p p p p |
+6 | . . . q . . . . |
+5 | . . . p . . . . |
+4 | . . . P . . . . |
+3 | . . . Q . . . . |
+2 | P P P . P P P P |
+1 | R N B . K B N R |
+  +-----------------+
+    a b c d e f g h
+
+White plays Qxh7 (d3h7) | CPU | legal choices: 42 | device 0
+
+Ply 5  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b . k b n r |
+7 | p p p . p p p Q |
+6 | . . . q . . . . |
+5 | . . . p . . . . |
+4 | . . . P . . . . |
+3 | . . . . . . . . |
+2 | P P P . P P P P |
+1 | R N B . K B N R |
+  +-----------------+
+    a b c d e f g h
+
+Black plays Rxh7 (h8h7) | CPU | legal choices: 41 | device 0
+
+Ply 6  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b . k b n . |
+7 | p p p . p p p r |
+6 | . . . q . . . . |
+5 | . . . p . . . . |
+4 | . . . P . . . . |
+3 | . . . . . . . . |
+2 | P P P . P P P P |
+1 | R N B . K B N R |
+  +-----------------+
+    a b c d e f g h
+
+White plays e4 (e2e4) | CPU | legal choices: 26 | device 0
+
+Ply 7  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b . k b n . |
+7 | p p p . p p p r |
+6 | . . . q . . . . |
+5 | . . . p . . . . |
+4 | . . . P P . . . |
+3 | . . . . . . . . |
+2 | P P P . . P P P |
+1 | R N B . K B N R |
+  +-----------------+
+    a b c d e f g h
+
+Black plays dxe4 (d5e4) | CPU | legal choices: 47 | device 0
+
+Ply 8  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b . k b n . |
+7 | p p p . p p p r |
+6 | . . . q . . . . |
+5 | . . . . . . . . |
+4 | . . . P p . . . |
+3 | . . . . . . . . |
+2 | P P P . . P P P |
+1 | R N B . K B N R |
+  +-----------------+
+    a b c d e f g h
+
+White plays Bb5+ (f1b5) | CPU | legal choices: 32 | device 0
+
+Ply 9  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n b . k b n . |
+7 | p p p . p p p r |
+6 | . . . q . . . . |
+5 | . B . . . . . . |
+4 | . . . P p . . . |
+3 | . . . . . . . . |
+2 | P P P . . P P P |
+1 | R N B . K . N R |
+  +-----------------+
+    a b c d e f g h
+
+Black plays Bd7 (c8d7) | CPU | legal choices: 7 | device 0
+
+Ply 10  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n . . k b n . |
+7 | p p p b p p p r |
+6 | . . . q . . . . |
+5 | . B . . . . . . |
+4 | . . . P p . . . |
+3 | . . . . . . . . |
+2 | P P P . . P P P |
+1 | R N B . K . N R |
+  +-----------------+
+    a b c d e f g h
+
+White plays Bxd7+ (b5d7) | CPU | legal choices: 36 | device 0
+
+Ply 11  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n . . k b n . |
+7 | p p p B p p p r |
+6 | . . . q . . . . |
+5 | . . . . . . . . |
+4 | . . . P p . . . |
+3 | . . . . . . . . |
+2 | P P P . . P P P |
+1 | R N B . K . N R |
+  +-----------------+
+    a b c d e f g h
+
+Black plays Kxd7 (e8d7) | CPU | legal choices: 4 | device 0
+
+Ply 12  |  White: CUDA Agent A  vs  Black: CUDA Agent B
+  +-----------------+
+8 | r n . . . b n . |
+7 | p p p k p p p r |
+6 | . . . q . . . . |
+5 | . . . . . . . . |
+4 | . . . P p . . . |
+3 | . . . . . . . . |
+2 | P P P . . P P P |
+1 | R N B . K . N R |
+  +-----------------+
+    a b c d e f g h
+
+Result: * - move limit reached
+PGN/FEN final position: rn3bn1/pppkpppr/3q4/8/3Pp3/8/PPP2PPP/RNB1K1NR w KQ - 0 7
