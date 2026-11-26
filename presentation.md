@@ -6,7 +6,7 @@
 
 ## Slide 2 — Code and one move (0:35–1:40)
 
-“`play.py` asks `python-chess` for the legal moves in the current position, then launches the active side’s worker with the board FEN and device ID. `chess_agent.py` converts every legal move into five features: source square, destination square, captured-piece value, promotion value, and whether it gives check. In `cuda/chess_eval.cu`, one CUDA thread scores each candidate in parallel. Captures and promotions have material values; check and central activity add smaller bonuses. The worker returns the top UCI move. The referee checks that it is legal before applying it. The next process receives the new FEN. The rules are on the CPU; candidate scoring is on the GPU.”
+“`play.py` runs two persistent Python threads, one for White and one for Black. The referee writes the current FEN and creates that side’s turn lock file. The active thread reads the lock and position, then `chess_agent.py` converts every legal move into five features: source square, destination square, captured-piece value, promotion value, and whether it gives check. In `cuda/chess_eval.cu`, one CUDA thread scores each candidate in parallel. Captures and promotions have material values; check and central activity add smaller bonuses. The thread returns the top UCI move and removes its lock. The referee checks the move, applies it, writes the updated FEN and creates the opponent’s lock. The rules are on the CPU; candidate scoring is on the GPU. The same device can be assigned to both threads when only one GPU is available.”
 
 ## Slide 3 — Demonstration and visualization (1:40–2:35)
 
